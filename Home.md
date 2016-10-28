@@ -3,13 +3,27 @@
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
 ## Definitions
-### Peer-to-peer
-### Mesh networking
-### Ad-hoc networking
+### Peer-to-peer networks
+Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-to-peer computer networks -> peer-to-peer on mobile applications
+### Mesh networks
+Train of thought: Mesh networks -> wireless mesh network
+
+A mesh network is a network topology in which each node relays data for the network. All nodes cooperate in the distribution of data in the network. Technique: either flooding or routing. 
+
+Routing: message is propagated along a path by hopping from node to node until it reaches its destination. Relevant: Shortest Path Bridging, a self-healing algorithm. Flooding: a simple computer network routing algorithm in which every incoming packe is sent through every outgoing link except the one it arrived on. (Advantage: Simple to implement, will use shortest path, packet will be delivered; disadvantage: costly bc of wasted bandwidth, duplicated packets may circulate forever if no precautions are taken)
+
+Mesh networks are typically wireless.
+(Wireless) mesh networks can be seen as a special type of (wireless) ad-hoc networks. 
+
+Examples: OLPC, freifunk
+### Ad-hoc networks
+An ad-hoc network is formed ad hoc when wireless devices come within communication range of each other. 
+
 ### Smartphone
 
 ## Infrastructural and societal circumstances in Germany
-Studies... see bookmarks
+* Studies: [link](http://dfmonitor.eu/)
+* Secondary liability is the legal situation that makes the owners of open / non-encrypted wireless access points liable for what other users do over their internet connection [source](https://en.wikipedia.org/wiki/Freifunk)
 
 ## The cross-platform challenge
 * [The Sorry State of P2P (blog post)](http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/) -> Conclusion: Android and iOS come with different technologies, the only common ground is BLE (Bluetooth Low Energy) ☹️

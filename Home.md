@@ -4,9 +4,6 @@
 
 ## Definitions
 
-### Peer-to-peer networks
-Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-to-peer computer networks -> peer-to-peer on mobile applications
-
 ### Mesh networks
 Train of thought: Mesh networks -> wireless mesh network
 
@@ -19,8 +16,6 @@ Routing: message is propagated along a path by hopping from node to node until i
 Mesh networks are typically wireless.
 
 #### Wireless mesh networks
-Often consist of mesh clients, mesh routers, gateways. 
-
 Examples: OLPC, freifunk
 
 ### Ad-hoc networks
@@ -28,6 +23,16 @@ Network is called ad hoc because it does not rely on a preexisting infrastructur
 Instead, each node participates in routing by forwarding data for other nodes, so the determination of which nodes forward data is made dynamically on the basis of network connectivity.
 [source](https://wiki.p2pfoundation.net/Wireless_Ad-Hoc_Network)
 An ad-hoc network is formed ad hoc when wireless devices come into each other's communication range. [source](https://wiki.p2pfoundation.net/Wireless_Mesh_Networks)
+
+#### Wireless ad-hoc networks (WANET)
+Wireless mobile ad hoc networks are self-configuring, dynamic networks in which nodes are free to move. Wireless networks lack the complexities of infrastructure setup and administration, enabling devices to create and join networks "on the fly" – anywhere, anytime. [source](Chai Keong Toh. Ad Hoc Mobile Wireless Networks. United States: Prentice Hall Publishers, 2002)
+
+MANET – Mobile Ad Hoc Networks
+WMN – Wireless Mesh Networks
+WSN – Wireless Sensor Networks
+
+### Peer-to-peer networks
+Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-to-peer computer networks -> peer-to-peer on mobile applications
 
 ### Smartphone
 

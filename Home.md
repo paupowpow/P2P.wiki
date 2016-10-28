@@ -45,6 +45,10 @@ Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-
 
 ### Routers and Routing
 
+### WLAN Router
+What is commonly referred to as WLAN router is a combination of WAP (Wireless Access Point), switch and router. The routing is done between WLAN and WAN, or LAN and WAN. 
+WAP
+
 ## Infrastructural and societal circumstances in Germany
 * Studies: [link](http://dfmonitor.eu/)
 * Secondary liability is the legal situation that makes the owners of open / non-encrypted wireless access points liable for what other users do over their internet connection [source](https://en.wikipedia.org/wiki/Freifunk)
@@ -53,6 +57,9 @@ Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-
 * [The Sorry State of P2P (blog post)](http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/) -> Conclusion: Android and iOS come with different technologies, the only common ground is BLE (Bluetooth Low Energy) ☹️
 * iOS7 includes [Multipeer Connectivity](https://developer.apple.com/reference/multipeerconnectivity)
 * Android has [Wi-Fi Peer-to-Peer](https://developer.android.com/guide/topics/connectivity/wifip2p.html)
+
+## AllJoyn – Qualcomm's open-source cross-platform peer-to-peer framework
+* The AllJoyn protocol is transport-layer-agnostic
 
 ## Implementation examples of P2P in mobile applications
 ### Firechat

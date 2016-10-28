@@ -12,6 +12,9 @@ Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 ## Infrastructural and societal circumstances in Germany
 Studies... see bookmarks
 
+## The cross-platform challenge
+[The Sorry State of P2P](http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/)
+
 ## Implementation examples of P2P in mobile applications
 ### Firechat
 ### Serval

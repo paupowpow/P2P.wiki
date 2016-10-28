@@ -24,17 +24,26 @@ Instead, each node participates in routing by forwarding data for other nodes, s
 [source](https://wiki.p2pfoundation.net/Wireless_Ad-Hoc_Network)
 An ad-hoc network is formed ad hoc when wireless devices come into each other's communication range. [source](https://wiki.p2pfoundation.net/Wireless_Mesh_Networks)
 
-#### Wireless ad-hoc networks (WANET)
-Wireless mobile ad hoc networks are self-configuring, dynamic networks in which nodes are free to move. Wireless networks lack the complexities of infrastructure setup and administration, enabling devices to create and join networks "on the fly" – anywhere, anytime. [source](Chai Keong Toh. Ad Hoc Mobile Wireless Networks. United States: Prentice Hall Publishers, 2002)
+Ad hoc as opposed to managed
 
-MANET – Mobile Ad Hoc Networks
-WMN – Wireless Mesh Networks
-WSN – Wireless Sensor Networks
+Categories:
+* MANET – Mobile Ad Hoc Networks
+* WMN – Wireless Mesh Networks
+* WSN – Wireless Sensor Networks
+
+#### Wireless ad-hoc networks (WANET)
+Wireless mobile ad hoc networks are self-configuring, dynamic networks in which nodes are free to move. Wireless networks lack the complexities of infrastructure setup and administration, enabling devices to create and join networks "on the fly" – anywhere, anytime. (source: Chai Keong Toh. Ad Hoc Mobile Wireless Networks. United States: Prentice Hall Publishers, 2002)
+continuously self-configuring, infrastructure-less network of mobile devices connected without wires
+
+##### Smartphone ad hoc networks (SPAN)
+SPANs leverage the existing hardware (primarily Bluetooth, Wi-Fi) in smartphones to create peer-to-peer networks without relying on cellular carrier networks, wireless access points, or traditional infrastructure. [source](https://en.wikipedia.org/wiki/Wireless_ad_hoc_network)
 
 ### Peer-to-peer networks
 Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-to-peer computer networks -> peer-to-peer on mobile applications
 
 ### Smartphone
+
+### Routers and Routing
 
 ## Infrastructural and societal circumstances in Germany
 * Studies: [link](http://dfmonitor.eu/)

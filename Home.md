@@ -4,6 +4,16 @@
 
 ## Definitions
 
+* ad-hoc network
+    * WANET
+        * MANET
+            * iMANET
+            * SPAN (P2P!)
+            * VANET
+    * WMN (freifunk!)
+    * WSN
+
+
 ### Mesh networks
 Train of thought: Mesh networks -> wireless mesh network
 

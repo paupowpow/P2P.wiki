@@ -1,5 +1,5 @@
 # Peer-to-Peer Networking on Mobile Devices
-* Read: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5808b847ebc364ca39dbe835)
+* Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
 ## Definitions
@@ -12,9 +12,9 @@
 Studies... see bookmarks
 
 ## The cross-platform challenge
-* [The Sorry State of P2P (blog post)](http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/)
-* iOS7 includes Multipeer Connectivity
-* blabla
+* [The Sorry State of P2P (blog post)](http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/) -> Conclusion: Android and iOS come with different technologies, the only common ground is BLE (Bluetooth Low Energy) ☹️
+* iOS7 includes [Multipeer Connectivity](https://developer.apple.com/reference/multipeerconnectivity)
+* Android has [Wi-Fi Peer-to-Peer](https://developer.android.com/guide/topics/connectivity/wifip2p.html)
 
 ## Implementation examples of P2P in mobile applications
 ### Firechat

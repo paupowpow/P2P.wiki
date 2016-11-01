@@ -2,6 +2,10 @@
 * Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
+## Explore: How Android and iOS apps do networking
+
+
+
 ## Definitions
 
 * ad-hoc network

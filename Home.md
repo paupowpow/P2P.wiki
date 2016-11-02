@@ -8,7 +8,7 @@
 
 ## Definitions
 
-* ad-hoc network
+* Wireless networks
     * WANET
         * MANET
             * iMANET

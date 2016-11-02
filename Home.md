@@ -6,16 +6,17 @@
 
 
 
-## Definitions
+## Terminology and structure
 
-* WANET
-    * MANET
+* WANET (Wireless Ad hoc Networks)
+    * MANET (Mobile Ad hoc Networks)
         * iMANET
-        * SPAN (P2P!)
-        * VANET
-    * WMN (freifunk!)
-    * WSN
+        * SPAN (Smart Phone Ad hoc Networks) [you are here!]
+        * VANET (Vehicle Ad hoc Networks)
+    * WMN (Wireless Mesh Networks) [this is where freifunk is at!]
+    * WSN (Wireless Sensor Networks)
 
+* Client-server model VS Peer-to-peer
 
 ### Mesh networks
 Train of thought: Mesh networks -> wireless mesh network

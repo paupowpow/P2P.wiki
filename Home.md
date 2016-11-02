@@ -8,6 +8,8 @@
 
 ## Terminology and structure
 
+* Client-server model VS Peer-to-peer
+
 * WANET (Wireless Ad hoc Networks)
     * MANET (Mobile Ad hoc Networks)
         * iMANET
@@ -20,8 +22,6 @@
 Dr. Somayeh Taheri (http://www.uni-goettingen.de/en/133507.html) has published a body work around the topic of MANETs, particularly security and privacy issues of wireless networks. Example:
 [Anonymity and Privacy in Wireless Mobile Ad Hoc
 Networks](http://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-000D-F076-3/taheri.pdf)
-
-* Client-server model VS Peer-to-peer
 
 ### Mesh networks
 Train of thought: Mesh networks -> wireless mesh network

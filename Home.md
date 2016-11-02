@@ -8,12 +8,11 @@
 
 ## Definitions
 
-* Wireless networks
-    * WANET
-        * MANET
-            * iMANET
-            * SPAN (P2P!)
-            * VANET
+* WANET
+    * MANET
+        * iMANET
+        * SPAN (P2P!)
+        * VANET
     * WMN (freifunk!)
     * WSN
 

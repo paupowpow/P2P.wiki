@@ -23,6 +23,7 @@ Dr. Somayeh Taheri (http://www.uni-goettingen.de/en/133507.html) has published a
 [Anonymity and Privacy in Wireless Mobile Ad Hoc
 Networks](http://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-000D-F076-3/taheri.pdf)
 
+
 ### Mesh networks
 Train of thought: Mesh networks -> wireless mesh network
 

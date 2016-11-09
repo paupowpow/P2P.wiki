@@ -69,6 +69,9 @@ Train of thought: Peer-to-peer idea in general -> peer-to-peer networks -> peer-
 What is commonly referred to as WLAN router is a combination of WAP (Wireless Access Point), switch and router. The routing is done between WLAN and WAN, or LAN and WAN. 
 WAP
 
+### network effects 
+what makes a messenger platform valuable is not how great, secure, or feature-rich this platform is, but rather how many people can be reached with it 
+
 ## Infrastructural and societal circumstances in Germany
 * Studies: [link](http://dfmonitor.eu/)
 * Secondary liability is the legal situation that makes the owners of open / non-encrypted wireless access points liable for what other users do over their internet connection [source](https://en.wikipedia.org/wiki/Freifunk)

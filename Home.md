@@ -52,7 +52,9 @@ Networks by Taheri)
 * nodes do not have access to high power supplies, restricted to battery power capacity -> energy efficiency is an important requirement
 * nodes function as hosts as well as routers in the network to route datapackets between communicating pairs
 * are autonomous networks interconnected in a multi-hop manner via wireless links bewtween the nodes 
+
 (source: Johann Van Der Merwe, Dawoud Dawoud and Stephen McDonald. A survey on peer-to-peer key management for mobile ad hoc networks. ACM Comput. Surv., vol. 39, no. 1, page 1, 2007. (Cited on page 4.)
+
 * the determination of which nodes forward data is made dynamically based on the network connectivity (source: https://en.wikipedia.org/wiki/Wireless_ad_hoc_network) -> therefore WMN is also ad hoc 
 (source: Computer Networking by Kurose, Ross pp506-507)
 * hosts are not associated with a base station (as is the case in infrastructure mode)

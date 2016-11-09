@@ -25,6 +25,14 @@
 * one server not enough? server farms
 * example: the Web, e-mail
 
+### Peer-to-peer and client-server hybrid
+* example: Napster
+    * p2p: files exchanged directly among peers without passing through servers
+    * cs: peer queries a central server to determine which currently-up peers have a desired file
+* example: instant messaging
+    * p2p:  text sent between two users does not go through server
+    * cs: peers register themselves at a central server when going online, and peers contact server to know which peers are currently up
+
 ### Trying to structure network categories
 * WANET (Wireless Ad hoc Networks)
     * MANET (Mobile Ad hoc Networks)

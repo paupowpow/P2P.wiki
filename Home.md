@@ -8,7 +8,25 @@
 
 ## Terminology and structure
 
-* Client-server model VS Peer-to-peer
+* Client-server model VS peer-to-peer
+
+### Peer-to-peer
+* is an application architecture
+* counter part to client-server architecture
+* no always-on server
+* participating hosts can change IP address every time they come on
+* peers communicate directly with each other without passing through some special server
+* pro: scalability (each oncoming peer increases demand but also service capacity)
+* con: difficult to manage because highly distributed & decentralized
+* example: Napster
+
+### Client-server 
+* is an application architecture
+* counter part to peer-to-peer
+* has an always-on host, the server, which services requests from many other hosts, the clients
+* server has a fixed, well-known IP address
+* one server not enough? server farms
+* example: the Web, e-mail
 
 * WANET (Wireless Ad hoc Networks)
     * MANET (Mobile Ad hoc Networks)

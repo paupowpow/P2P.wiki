@@ -5,10 +5,7 @@
 ## Explore: How Android and iOS apps do networking
 
 
-
 ## Terminology and structure
-
-* Client-server model VS peer-to-peer
 
 ### Peer-to-peer
 * is an application architecture
@@ -28,6 +25,7 @@
 * one server not enough? server farms
 * example: the Web, e-mail
 
+### Trying to structure network categories
 * WANET (Wireless Ad hoc Networks)
     * MANET (Mobile Ad hoc Networks)
         * iMANET

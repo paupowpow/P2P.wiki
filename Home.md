@@ -53,13 +53,28 @@ Networks by Taheri)
 * nodes function as hosts as well as routers in the network to route datapackets between communicating pairs
 * are autonomous networks interconnected in a multi-hop manner via wireless links bewtween the nodes 
 (source: Johann Van Der Merwe, Dawoud Dawoud and Stephen McDonald. A survey on peer-to-peer key management for mobile ad hoc networks. ACM Comput. Surv., vol. 39, no. 1, page 1, 2007. (Cited on page 4.)
+* the determination of which nodes forward data is made dynamically based on the network connectivity (source: https://en.wikipedia.org/wiki/Wireless_ad_hoc_network) -> therefore WMN is also ad hoc 
+(source: Computer Networking by Kurose, Ross pp506-507)
+* hosts are not associated with a base station (as is the case in infrastructure mode)
+* hosts themselves must provide for services such as routing, address assignment, DNS-like name translation, etc
+
+### WMN
+* radio nodes organized in a mesh topology (source: https://en.wikipedia.org/wiki/Wireless_mesh_network)
+* a form of WANET
+* mesh clients are wireless devices (laptops, cell phones)
+* mesh routers: forward traffic to/from the gateways
+* gateways may but need not be connected to the internet
+* self forming, self healing -> self organizing network (SON), just like the others
+* not restricted to any one technology or protocol
+* application examples and communities: OLPC, freifunk & similar communities
+* there are more than 70 competing schemes for routing packets across mesh networks
 
 ### MANET Mobile Ad Hoc Networks
 * self-configuring networks of mobile devices 
 * applications: 
     * Bluetooth (exchange data in short distance between devices such as mobile phones, PCs, printers)
     * Military (communicate voice or data about the current battle field situation while moving in the field, nodes are in radio range of one neighbor)
-    * Temporary networks (meetings, conferences, conventions to share data OR disasters, when local infrastructure is destroyed)
+    * Temporary networks (meetings, conferences, conventions to share data OR disasters, when local infrastructure is destroyed) 
     * Vehicular networks, VANETs (local communication between cars or cars and roadside access points)
     * Sensor networks (smart buildings, environmental parameter measuring)
 

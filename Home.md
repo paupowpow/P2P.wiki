@@ -33,6 +33,38 @@
     * p2p:  text sent between two users does not go through server
     * cs: peers register themselves at a central server when going online, and peers contact server to know which peers are currently up
 
+(sources: pp75-79 Computer Networking by Kurose, Ross)
+
+### Mesh
+* a network topology (among bus, ring, star, tree)
+* every computer is directly connected to every other one
+* con: expensive
+* pro: if one connection fails, there is always another route
+
+(source: p26 Communications and Networking by Cowley)
+
+
+### Ad hoc networks
+(source: Anonymity and Privacy in Wireless Mobile Ad Hoc
+Networks by Taheri)
+* when spontaneously constructed networks deal with immediate demands such as short term local communication
+* do not use any fixed infrastructure (no base station, access points, remote servers)
+* nodes do not have access to high power supplies, restricted to battery power capacity -> energy efficiency is an important requirement
+* nodes function as hosts as well as routers in the network to route datapackets between communicating pairs
+* are autonomous networks interconnected in a multi-hop manner via wireless links bewtween the nodes 
+(source: Johann Van Der Merwe, Dawoud Dawoud and Stephen McDonald. A survey on peer-to-peer key management for mobile ad hoc networks. ACM Comput. Surv., vol. 39, no. 1, page 1, 2007. (Cited on page 4.)
+
+### MANET Mobile Ad Hoc Networks
+* self-configuring networks of mobile devices 
+* applications: 
+    * Bluetooth (exchange data in short distance between devices such as mobile phones, PCs, printers)
+    * Military (communicate voice or data about the current battle field situation while moving in the field, nodes are in radio range of one neighbor)
+    * Temporary networks (meetings, conferences, conventions to share data OR disasters, when local infrastructure is destroyed)
+    * Vehicular networks, VANETs (local communication between cars or cars and roadside access points)
+    * Sensor networks (smart buildings, environmental parameter measuring)
+
+(source: Anonymity and Privacy in Wireless Mobile Ad Hoc Networks by Taheri)
+
 ### Trying to structure network categories
 * WANET (Wireless Ad hoc Networks)
     * MANET (Mobile Ad hoc Networks)

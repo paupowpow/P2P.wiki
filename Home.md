@@ -3,7 +3,16 @@
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
 ## Explore: How Android and iOS apps do networking
-* 
+
+Why is development of an application that performs cross-platform mobile ad hoc networking so difficult to achieve? Each platform has their own approach to enabling "High-bandwidth local connectivity without a central instance like a WiFi AP" (source: http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/)
+* iOS – Apple's networking framework Multipeer Connectivity: uses infrastructure Wi-Fi networks, peer-to-peer Wi-Fi, and Bluetooth personal area networks for the underlying transport
+* Android – (1) WiFi Peer-to-Peer (WiFi P2P): allows devices with appropriate hardware to connect directly to each other via Wi-Fi and (2) Bluetooth
+* the only technology that is shared: BLE (Bluetooth Low Energy), but payload size is only 21 bytes
+
+Reasons
+* If, as is the case with Apple's Multipeer Connectivity, you can provide a framework that is attractive to work for developers, but only works on your own platform, you may consolidate your position on the market.
+* Security concerns?
+* Difficult to ensure hardware compatibility (even on one platform, this is difficult: "Android 4.0 (API level 14) or later devices with the appropriate hardware" (source: Wi-Fi Peer-to-Peer documentation)) – this changes constantly, and, in the case of Android, is impossible to monitor because of all of the different hardware manufacturers. Does this rely a lot on hardware? Does this rely more on hardware than establishing a WLAN connection?
 
 ## Terminology and structure
 

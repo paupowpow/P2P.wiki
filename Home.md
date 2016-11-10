@@ -24,6 +24,8 @@
 * nodes operate as / can be both end hosts as well as routers
 * example: Firechat 
 
+(source: Peer-to-Peer Overlay in Mobile Ad-hoc Networks by Castro, Kassler, Chiasserini, Korpeoglu)
+
 ### Peer-to-peer
 * is an application architecture
 * counter part to client-server architecture
@@ -51,6 +53,11 @@
     * cs: peers register themselves at a central server when going online, and peers contact server to know which peers are currently up
 
 (sources: pp75-79 Computer Networking by Kurose, Ross)
+
+### Conclusion
+Peer-to-peer is an application architecture and a communication paradigm 
+-> Can be understood as an overlay on top of existing networks
+-> Higher-lever idea
 
 ### Mesh
 * a network topology (among bus, ring, star, tree)

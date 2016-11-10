@@ -3,7 +3,7 @@
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
 ## Explore: How Android and iOS apps do networking
-
+* 
 
 ## Terminology and structure
 
@@ -16,17 +16,28 @@
 * routers are relatively fixed (quasi-stationary)
 * clients connect to mesh routers as they would to normal access points 
 * multi-hop forwarding
-* example: Freifunk
+* no direct connectivity between clients (source2)
+* example: Freifunk, Serval
+* use cases:
+    * Wi-Fi connectivity in small/big businesses/campuses
+    * video monitoring
 
 #### 2. MANET (Mobile Ad Hoc Network)
 * mobile nodes that communicate using wireless links in a network without preexisting infrastructure
 * multi-hop -> nodes forward packets wirelessly towards other nodes; in this case: hop-by-hop
 * nodes operate as / can be both end hosts as well as routers
-* example: Firechat 
+* example: Firechat, SPAN project
+* use cases:
+    * military/battlefield
+    * emergency
+    * personal: for communities/conferences/group meetings/schools/demonstrations/festivals
 
 (source: Peer-to-Peer Overlay in Mobile Ad-hoc Networks by Castro, Kassler, Chiasserini, Korpeoglu)
+(source2: On Mobile Mesh Networks by Namiot)
 
-### Peer-to-peer
+### Peer-to-peer and Client-server
+
+#### 1. Peer-to-peer
 * is an application architecture
 * counter part to client-server architecture
 * no always-on server
@@ -36,7 +47,7 @@
 * con: difficult to manage because highly distributed & decentralized
 * example: Napster
 
-### Client-server 
+#### 2. Client-server 
 * is an application architecture
 * counter part to peer-to-peer
 * has an always-on host, the server, which services requests from many other hosts, the clients
@@ -44,7 +55,7 @@
 * one server not enough? server farms
 * example: the Web, e-mail
 
-### Peer-to-peer and client-server hybrid
+#### 3. Peer-to-peer and client-server hybrid
 * example: Napster
     * p2p: files exchanged directly among peers without passing through servers
     * cs: peer queries a central server to determine which currently-up peers have a desired file

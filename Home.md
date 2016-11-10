@@ -7,6 +7,23 @@
 
 ## Terminology and structure
 
+### 1. WANET (Wireless Ad Hoc Network) 
+* ad hoc -> routing of packets happens spontaneously, there is no preexisting, fixed infrastructure
+* wireless -> via radio, whether it's using wireless Ethernet/Wi-Fi (IEEE 802.11 technology) or Bluetooth
+
+#### 1.1. WMN (Wireless Mesh Network)
+* consists of routers connected in a wireless mesh topology
+* routers are relatively fixed (quasi-stationary)
+* clients connect to mesh routers as they would to normal access points 
+* multi-hop forwarding
+* example: Freifunk
+
+#### 1.2. MANET (Mobile Ad Hoc Network)
+* mobile nodes that communicate using wireless links in a network without preexisting infrastructure
+* multi-hop -> nodes forward packets wirelessly towards other nodes; in this case: hop-by-hop
+* nodes operate as / can be both end hosts as well as routers
+* example: Firechat 
+
 ### Peer-to-peer
 * is an application architecture
 * counter part to client-server architecture
@@ -50,8 +67,8 @@ Networks by Taheri)
 * when spontaneously constructed networks deal with immediate demands such as short term local communication
 * do not use any fixed infrastructure (no base station, access points, remote servers)
 * nodes do not have access to high power supplies, restricted to battery power capacity -> energy efficiency is an important requirement
-* nodes function as hosts as well as routers in the network to route datapackets between communicating pairs
-* are autonomous networks interconnected in a multi-hop manner via wireless links bewtween the nodes 
+* nodes function as hosts as well as routers in the network to route data packets between communicating pairs
+* are autonomous networks interconnected in a multi-hop manner via wireless links between the nodes 
 
 (source: Johann Van Der Merwe, Dawoud Dawoud and Stephen McDonald. A survey on peer-to-peer key management for mobile ad hoc networks. ACM Comput. Surv., vol. 39, no. 1, page 1, 2007. (Cited on page 4.)
 
@@ -102,7 +119,7 @@ Train of thought: Mesh networks -> wireless mesh network
 
 A mesh network is a network topology in which each node relays data for the network. All nodes cooperate in the distribution of data in the network. Technique: either flooding or routing. 
 
-Routing: message is propagated along a path by hopping from node to node until it reaches its destination. Relevant: Shortest Path Bridging, a self-healing algorithm. Flooding: a simple computer network routing algorithm in which every incoming packe is sent through every outgoing link except the one it arrived on. (Advantage: Simple to implement, will use shortest path, packet will be delivered; disadvantage: costly bc of wasted bandwidth, duplicated packets may circulate forever if no precautions are taken)
+Routing: message is propagated along a path by hopping from node to node until it reaches its destination. Relevant: Shortest Path Bridging, a self-healing algorithm. Flooding: a simple computer network routing algorithm in which every incoming packet is sent through every outgoing link except the one it arrived on. (Advantage: Simple to implement, will use shortest path, packet will be delivered; disadvantage: costly bc of wasted bandwidth, duplicated packets may circulate forever if no precautions are taken)
 
 (Wireless) mesh networks can be seen as a special type of (wireless) ad-hoc networks. 
 

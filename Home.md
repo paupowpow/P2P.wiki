@@ -60,8 +60,7 @@ Peer-to-peer is an application architecture and a communication paradigm
 -> Higher-lever idea
 
 ---
-older 
----
+[older]
 
 ### Mesh
 * a network topology (among bus, ring, star, tree)

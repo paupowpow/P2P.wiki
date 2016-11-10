@@ -56,8 +56,8 @@
 
 ### Conclusion
 Peer-to-peer is an application architecture and a communication paradigm 
--> Can be understood as an overlay on top of existing networks
--> Higher-lever idea
+-> Can be understood as an overlay on top of existing networks (such as WMNs, MANETs)
+-> Is the higher-level idea
 
 ---
 [older]

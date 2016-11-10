@@ -59,6 +59,10 @@ Peer-to-peer is an application architecture and a communication paradigm
 -> Can be understood as an overlay on top of existing networks
 -> Higher-lever idea
 
+---
+older 
+---
+
 ### Mesh
 * a network topology (among bus, ring, star, tree)
 * every computer is directly connected to every other one
@@ -66,7 +70,6 @@ Peer-to-peer is an application architecture and a communication paradigm
 * pro: if one connection fails, there is always another route
 
 (source: p26 Communications and Networking by Cowley)
-
 
 ### Ad hoc networks
 (source: Anonymity and Privacy in Wireless Mobile Ad Hoc

@@ -7,18 +7,18 @@
 
 ## Terminology and structure
 
-### 1. WANET (Wireless Ad Hoc Network) 
+### WANET (Wireless Ad Hoc Network) 
 * ad hoc -> routing of packets happens spontaneously, there is no preexisting, fixed infrastructure
 * wireless -> via radio, whether it's using wireless Ethernet/Wi-Fi (IEEE 802.11 technology) or Bluetooth
 
-#### 1.1. WMN (Wireless Mesh Network)
+#### 1. WMN (Wireless Mesh Network)
 * consists of routers connected in a wireless mesh topology
 * routers are relatively fixed (quasi-stationary)
 * clients connect to mesh routers as they would to normal access points 
 * multi-hop forwarding
 * example: Freifunk
 
-#### 1.2. MANET (Mobile Ad Hoc Network)
+#### 2. MANET (Mobile Ad Hoc Network)
 * mobile nodes that communicate using wireless links in a network without preexisting infrastructure
 * multi-hop -> nodes forward packets wirelessly towards other nodes; in this case: hop-by-hop
 * nodes operate as / can be both end hosts as well as routers

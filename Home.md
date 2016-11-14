@@ -2,6 +2,15 @@
 * Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
+## AllJoyn
+### Security
+- no security at AllJoyn router layer
+- authentication & encryption at AllJoyn application layer
+- auth mechanisms: read here... https://allseenalliance.org/framework/documentation/learn/core/system-description/alljoyn-security
+
+### Chat Sample App
+- https://allseenalliance.org/framework/documentation/develop/run-sample-apps/chat/android
+
 ## Explore: How Android and iOS apps do networking
 
 Why is development of an application that performs cross-platform mobile ad hoc networking so difficult to achieve? Each platform has their own approach to enabling "High-bandwidth local connectivity without a central instance like a WiFi AP" (source: http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/)

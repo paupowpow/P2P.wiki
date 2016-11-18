@@ -2,6 +2,18 @@
 * Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
+## Google Nearby
+### Developer Guidelines:
+* respect user privacy
+* help user understand what data the app will expose to nearby users
+* require the user to perform an explicit action to activate Nearby
+* battery consumption: Nearby's use of radios and sensors will cause your app to consume battery at 2.5-3.5 times the normal rate
+* only use one Activity AND when this Activity is running in foreground for establishing the connection
+
+## WiFi Direct
+* enables devices to easily connect with each other
+* does not require wireless access point (WAP)
+
 ## AllJoyn
 ### Security
 - no security at AllJoyn router layer

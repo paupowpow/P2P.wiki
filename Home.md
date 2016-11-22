@@ -23,6 +23,9 @@
 ### Chat Sample App
 - https://allseenalliance.org/framework/documentation/develop/run-sample-apps/chat/android
 
+### Android Studio
+- Eclipse is supported IDE
+
 ## Explore: How Android and iOS apps do networking
 
 Why is development of an application that performs cross-platform mobile ad hoc networking so difficult to achieve? Each platform has their own approach to enabling "High-bandwidth local connectivity without a central instance like a WiFi AP" (source: http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/)
@@ -38,7 +41,7 @@ Reasons
 ## Terminology and structure
 
 ### WANET (Wireless Ad Hoc Network) 
-* ad hoc -> routing of packets happens spontaneously, there is no preexisting, fixed infrastructure
+* ad hoc -> devices connect without an access point (when they are within range of each other), routing of packets happens spontaneously, there is no preexisting, fixed infrastructure
 * wireless -> via radio, whether it's using wireless Ethernet/Wi-Fi (IEEE 802.11 technology) or Bluetooth
 
 #### 1. WMN (Wireless Mesh Network)
@@ -73,6 +76,7 @@ Reasons
 * no always-on server
 * participating hosts can change IP address every time they come on
 * peers communicate directly with each other without passing through some special server
+* exploits the resources in users' computers – storage, content, CPU cycles and human presence (Kurose and Ross p.58)
 * pro: scalability (each oncoming peer increases demand but also service capacity)
 * con: difficult to manage because highly distributed & decentralized
 * example: Napster

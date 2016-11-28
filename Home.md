@@ -17,7 +17,12 @@
 ## AllJoyn
 * only works with shared access point between devices, i.e. have to be on the same network
 
-
+## p2pkit.io
+* is an SDK 
+* is it cross-platform?
+* does it work when devices are not in the same wifi network? yes
+* is it open-source? 
+(source: http://p2pkit.io/developer/)
 ### Security
 * no security at AllJoyn router layer
 * authentication & encryption at AllJoyn application layer
@@ -40,6 +45,8 @@ Reasons
 * If, as is the case with Apple's Multipeer Connectivity, you can provide a framework that is attractive to work for developers, but only works on your own platform, you may consolidate your position on the market.
 * Security concerns?
 * Difficult to ensure hardware compatibility (even on one platform, this is difficult: "Android 4.0 (API level 14) or later devices with the appropriate hardware" (source: Wi-Fi Peer-to-Peer documentation)) – this changes constantly, and, in the case of Android, is impossible to monitor because of all of the different hardware manufacturers. Does this rely a lot on hardware? Does this rely more on hardware than establishing a WLAN connection?
+
+## Routing algorithms in MANETs?
 
 ## Terminology and structure
 

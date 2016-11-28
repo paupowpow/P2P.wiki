@@ -15,16 +15,19 @@
 * does not require wireless access point (WAP)
 
 ## AllJoyn
+* only works with shared access point between devices, i.e. have to be on the same network
+
+
 ### Security
-- no security at AllJoyn router layer
-- authentication & encryption at AllJoyn application layer
-- auth mechanisms: read here... https://allseenalliance.org/framework/documentation/learn/core/system-description/alljoyn-security
+* no security at AllJoyn router layer
+* authentication & encryption at AllJoyn application layer
+* auth mechanisms: read here... https://allseenalliance.org/framework/documentation/learn/core/system-description/alljoyn-security
 
 ### Chat Sample App
-- https://allseenalliance.org/framework/documentation/develop/run-sample-apps/chat/android
+* https://allseenalliance.org/framework/documentation/develop/run-sample-apps/chat/android
 
 ### Android Studio
-- Eclipse is supported IDE
+* Eclipse is supported IDE
 
 ## Explore: How Android and iOS apps do networking
 

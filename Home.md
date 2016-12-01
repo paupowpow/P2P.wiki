@@ -2,6 +2,10 @@
 * Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
+## To Do / Write About
+* range of WLAN, Bluetooth
+* are Firechat
+
 ## Google Nearby
 ### Developer Guidelines:
 * respect user privacy
@@ -16,6 +20,7 @@
 
 ## AllJoyn
 * only works with shared access point between devices, i.e. have to be on the same network
+
 
 ## p2pkit.io
 * is an SDK 

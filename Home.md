@@ -4,7 +4,24 @@
 
 ## To Do / Write About
 * range of WLAN, Bluetooth
-* are Firechat
+* Firechat
+* security: sensitive data
+
+## Multipeer Connectivity
+- source: https://www.youtube.com/watch?v=5NDmDtgpCEw
+- introduced in iOS7, also MAC OS X ???
+- is a library
+- find nearby devices and communicate with them
+- protocols are undocumented -> reverse them -> see how they work behind the scenes
+- documentation on how to use it: yes. how it works: no.
+- encryption, authenticaton
+- uses bluetooth or wifi, tries to find the best, youc annot choose
+- reverse a protocol? look at packet capture -> 4 different protocols (2 not known to Wireshark)
+- Protocol 1: Bonjour (Apple technology) -> find services on a LAN. App advertises local MC service (choose name) and nearby devices can find it. They then get the IP adress and TCP port to connect to that service. 
+- Protocol 2: unknown, something with TCP -> each peer sends their PeerID first -> then three plist (property list of key value pairs) -> they exchange connection data keys / connection data (peer names, security options and candidate UDP sockets)
+- Protocol 3: list of candidate IP addresses and port numbers, it does connectivity checks to find the best network path to the other peer;
+- Protocol 4: unknown, somthing over UDP -> protocol used when sending messages; perform DTLS handshake (datagram transport layer security protocol), check the other peer's identity, exchange data
+-security analysis (16:50min): affects protocol 4, 
 
 ## Google Nearby
 ### Developer Guidelines:

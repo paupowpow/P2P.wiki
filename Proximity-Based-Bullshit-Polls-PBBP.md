@@ -1,5 +1,5 @@
 #### MVP
-create polls that users x hops away can answer / answer polls
+create polls that users x hops away can answer and answer polls
 
 #### Then
 * randomness question generator for easier onboarding

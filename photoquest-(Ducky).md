@@ -10,3 +10,16 @@ propagate and receive photo quests and take a photo to append to the photo quest
 * button -> hook up to camera
 * how to spawn quests? 5 onboarding quests that are the same for each user, then everyone can create quests
 * wireframes -> Sketch
+
+### Programming 🎉 
+- Realm for database stuff
+- Fragment instead of Activities: 
+- RecyclerView instead of normal ListView (maintains limited number of views)
+- ViewHolder: holds an item view, belongs to the _QuestOverviewLiestAdapter_ adapter. binds the data to the corresponding view for faster lookup. individual item views will hold strong references to ViewHolder objects.
+- adapters in general are a bridge between the view and the data, provide access to data items, make a View for each item
+- adapters in particular:
+    * QuestOverviewListAdapter extends **RealmRecyclerViewAdapter<Quest>**
+    * RealmRecyclerViewAdapter extends **RecyclerView.Adapter**: binds app specific data (quests) to views within RecyclerView (the cells), this is done with a RealmBaseAdapter
+    * RealmQuestAdapter extends **RealmModelAdapter<Quest>** 
+    * RealmModelAdapter extends **RealmBaseAdapter<T>**: binding UI elements to Realm data
+- Singleton pattern

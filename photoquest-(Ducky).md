@@ -11,7 +11,9 @@ propagate and receive photo quests and take a photo to append to the photo quest
 * how to spawn quests? 5 onboarding quests that are the same for each user, then everyone can create quests
 * wireframes -> Sketch
 
-### Programming 🎉 
+## Programming 🎉 
+
+### Structure
 - Realm for database stuff
 - Fragment instead of Activities: 
 - RecyclerView instead of normal ListView (maintains limited number of views)
@@ -23,3 +25,7 @@ propagate and receive photo quests and take a photo to append to the photo quest
     * RealmQuestAdapter extends **RealmModelAdapter<Quest>** 
     * RealmModelAdapter extends **RealmBaseAdapter<T>**: binding UI elements to Realm data
 - Singleton pattern
+
+### How to take photos?
+- use existing camera app, i.e. access a camera app that's already on the device instead of writing your own; because I am not reinventing the camera, I just use it to get a picture;
+- we use an Intent to fire up the external Activity

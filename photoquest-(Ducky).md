@@ -29,3 +29,8 @@ propagate and receive photo quests and take a photo to append to the photo quest
 ### How to take photos?
 - use existing camera app, i.e. access a camera app that's already on the device instead of writing your own; because I am not reinventing the camera, I just use it to get a picture;
 - we use an Intent to fire up the external Activity
+
+### Quest Refinements
+- quest has field isCompleted
+- when photo is taken and added to quest, quest isCompleted is set TRUE
+- list of quest: deactivate button for each quest with isCompleted TRUE 

@@ -6,6 +6,12 @@
 * range of WLAN, Bluetooth
 * Firechat
 * security: sensitive data
+* usability battery drain: solve with beacon or with on/off switch?
+* explain Realm database
+* Gradle vs Jenkins for managing dependencies
+* find a name for the app
+* change introductory perspective: more critical. p2p competing against better connectivity and use cases that have low investment interests: emergencies/demonstrations -> gimmick for festivals?
+
 
 ## Multipeer Connectivity
 - source: https://www.youtube.com/watch?v=5NDmDtgpCEw

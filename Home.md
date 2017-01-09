@@ -75,6 +75,7 @@ Reasons
 * Difficult to ensure hardware compatibility (even on one platform, this is difficult: "Android 4.0 (API level 14) or later devices with the appropriate hardware" (source: Wi-Fi Peer-to-Peer documentation)) – this changes constantly, and, in the case of Android, is impossible to monitor because of all of the different hardware manufacturers. Does this rely a lot on hardware? Does this rely more on hardware than establishing a WLAN connection?
 
 ## Routing algorithms in MANETs?
+Flooding and Hash Tables
 
 ## Terminology and structure
 
@@ -141,6 +142,13 @@ Reasons
 Peer-to-peer is an application architecture and a communication paradigm 
 -> Can be understood as an overlay on top of existing networks (such as WMNs, MANETs)
 -> Is the higher-level idea
+
+### Disadvantages of mobile p2p -> Effects on usability
+* both need to be online at the same time to actually exchange quests (workaround? transmit ID with beacon, then find them online? is this how happn works?)
+
+### Conclusion
+Have to look at peer-to-peer from an honest standpoint: what can be leveraged of p2p is the ability to make proximity connections and to enhance your analogue/real life experience. Using Wi-Fi and Bluetooth sensors to browse for peers constitutes a substantial battery drain for the user's phone, so in contrast to p2p networks that include static workstations (laptops), looking for peers is actually very user-hostile. And even in the area of static workstations, one of the main challenges of p2p is routing which includes registering and unregistering and finding active nodes. 
+
 
 ---
 [older]

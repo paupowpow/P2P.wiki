@@ -34,3 +34,17 @@ propagate and receive photo quests and take a photo to append to the photo quest
 - quest has field isCompleted
 - when photo is taken and added to quest, quest isCompleted is set TRUE
 - list of quest: deactivate button for each quest with isCompleted TRUE 
+
+### Simple description
+THe user wants to be challenged to explore the world around them.
+ 
+[App] gives you a photo quest and you go out to do what you do best: see the world with your eyes.
+
+After completing a photo quest, the quest will be (can be?) passed on to people who are nearby (and connected).
+Each completed photo quest is (can be?) passed on to people who are nearby.
+
+Equally, you (can?) receive new quests whenever someone is nearby (and connected).
+You will also receive new photo quest from people who are nearby.
+
+Browse any quest's photo chain to see how other people have handled the quest (what other people did with the quest?).
+

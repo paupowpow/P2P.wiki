@@ -11,7 +11,7 @@
 * Gradle vs Jenkins for managing dependencies
 * find a name for the app
 * change introductory perspective: more critical. p2p competing against better connectivity and use cases that have low investment interests: emergencies/demonstrations -> gimmick for festivals?
-
+* this weird onboarding thing for alljoyn: https://allseenalliance.org/framework/documentation/develop/run-sample-apps/onboarding/android
 
 ## Multipeer Connectivity
 - source: https://www.youtube.com/watch?v=5NDmDtgpCEw

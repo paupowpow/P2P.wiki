@@ -3,7 +3,7 @@
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
 ## To Do / Write About
-* range of WLAN, Bluetooth
+* range of WLAN, Bluetooth -> and which version?
 * Firechat
 * security: sensitive data
 * usability battery drain: solve with beacon or with on/off switch?

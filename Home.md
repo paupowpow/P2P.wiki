@@ -2,6 +2,10 @@
 * Thesis: [Peer-to-Peer Networking on Mobile Devices (sharelatex.com)](https://www.sharelatex.com/project/5811b21666acd29f3bf8a0b0)
 * Bookmarks: http://share.xmarks.com/folder/bookmarks/iFirMHBQMz
 
+## Synchronicity
+* Wi-Fi or WLAN
+* peer-to-peer or p2p or P2P
+
 ## To Do / Write About
 * range of WLAN, Bluetooth -> and which version?
 * Firechat

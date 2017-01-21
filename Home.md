@@ -7,16 +7,17 @@
 * peer-to-peer or p2p or P2P
 
 ## To Do / Write About
-* range of WLAN, Bluetooth -> and which version?
-* Firechat
+* X range of WLAN, Bluetooth -> and which version?
+* X Firechat
 * security: sensitive data
 * usability battery drain: solve with beacon or with on/off switch?
 * explain Realm database
 * Gradle vs Jenkins for managing dependencies
-* find a name for the app
+* X find a name for the app
 * change introductory perspective: more critical. p2p competing against better connectivity and use cases that have low investment interests: emergencies/demonstrations -> gimmick for festivals?
 * this weird onboarding thing for alljoyn: https://allseenalliance.org/framework/documentation/develop/run-sample-apps/onboarding/android
 * early on: mention this blog post http://blog.moritzhaarmann.de/blog/2014/04/27/sorry-state-of-p2p/
+* battery consumption, compare: firechat fotohop p2pkit-starter alljoyn 
 
 ## Multipeer Connectivity
 - source: https://www.youtube.com/watch?v=5NDmDtgpCEw

@@ -14,16 +14,18 @@ propagate and receive photo quests and take a photo to append to the photo quest
 ## Programming 🎉 
 
 ### TBD
-- quest shows wrong name, check if exist does not work X
+- X quest shows wrong name, check if exist does not work
 - hash the uuid used in quest id
 - give 5 onboarding quests
 - condition: create quest only accessible after 5 onboarding quests completed
-- create settings fragment
-- switch: enable/disable p2pkit, enable/disable p2pkit when in background X
-- create notifications tab
+- X create settings fragment
+- switch: enable/disable p2pkit, enable/disable p2pkit when in background
+- X create notifications tab
 - instead of toasts, create log list in notifications tab
 - include hop counter for quest
+- handle cached discovery
 
+- connection lost realize: 18:57:18.969 to 19:01:00.067 
 
 ### Structure
 - Realm for database stuff

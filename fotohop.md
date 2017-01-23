@@ -19,11 +19,16 @@ propagate and receive photo quests and take a photo to append to the photo quest
 - give 5 onboarding quests
 - condition: create quest only accessible after 5 onboarding quests completed
 - X create settings fragment
-- X switch: enable/disable p2pkit (what about stopP2pDiscovery(), solved)﻿
+- X switch: enable/disable p2pkit 
 
-Attempt to invoke virtual method﻿DuckyFragmentManager.startQuestDetailFragment(com.funk.paupowpow.ducky.model.data.Quest)' on a null object reference)
+what about stopP2pDiscovery() -> solved
 
-- switch: enable/disable p2pkit when in background
+Attempt to invoke virtual method﻿DuckyFragmentManager.startQuestDetailFragment(com.funk.paupowpow.ducky.model.data.Quest)' on a null object reference) -> solved
+
+Set switch to true when starting p2pkit? 
+NO, BUT: only allow p2pkit to start if the switch is set to true -> check for switch before starting!
+
+- NOT switch: enable/disable p2pkit when in background 
 - X create notifications tab
 - instead of toasts, create log list in notifications tab
 - include hop counter for quest
